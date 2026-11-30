@@ -1,0 +1,10 @@
+order_id,product,category,price,quantity,city,invalid_price,invalid_quantity
+201,Laptop,Electronics,45000000,2,tehran,False,False
+202,Mouse,Accessories,500000,5,tehran,False,False
+203,Phone,Electronics,25000000,1,shiraz,False,False
+204,Book,Education,800000,3,isfahan,False,False
+206,Unknown,Accessories,500000,4,unknown,False,False
+207,Laptop,Electronics,-100,2,tehran,True,False
+208,Mouse,Accessories,500000,0,shiraz,False,True
+209,Keyboard,Accessories,1200000,2,tabriz,False,False
+210,Phone,Electronics,25000000,-1,shiraz,False,True

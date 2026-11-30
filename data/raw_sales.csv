@@ -1,0 +1,11 @@
+order_id,product,category,price,quantity,city
+201,Laptop,Electronics,45000000,2,Tehran
+202,Mouse,Accessories,500000,5,tehran
+203,Phone,Electronics,25000000,1,Shiraz
+204,Book,Education,800000,3,Isfahan
+204,Book,Education,800000,3,Isfahan
+206,,Accessories,500000,4,
+207,Laptop,Electronics,-100,2,TEHRAN
+208,Mouse,Accessories,500000,0,Shiraz
+209,Keyboard,Accessories,1200000,2,Tabriz
+210,Phone,Electronics,25000000,-1,shiraz
